@@ -8,6 +8,7 @@ mkdir -p dist
 echo "== Copiando sitio de marketing =="
 cp index.html dist/
 cp logo.png dist/
+cp logo.svg dist/
 
 echo "== Instalando y compilando LMS =="
 cd frontend/lms
