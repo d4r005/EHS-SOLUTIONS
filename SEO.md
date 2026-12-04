@@ -32,32 +32,124 @@ Dominio canónico: **https://ehs-solutions.online**
 
 ## Pendiente 1 — Arreglar `www.ehs-solutions.online`
 
-Actualmente `https://www.ehs-solutions.online` responde **error 522** (Cloudflare no encuentra origen).
-Esto resta autoridad y confunde a Google.
+**Datos confirmados del proyecto:**
 
-En Cloudflare → DNS del dominio `ehs-solutions.online`:
+| Dato | Valor |
+|---|---|
+| Nameservers | `dane.ns.cloudflare.com`, `irena.ns.cloudflare.com` |
+| Proyecto Pages | `ehs-solutions.pages.dev` |
+| Dominio canónico | `ehs-solutions.online` |
+| Estado de `www` | Rota (error 522, el registro existe pero apunta a un origen muerto) |
 
-1. Agrega un registro **CNAME**:
-   - Nombre: `www`
-   - Destino: `ehs-solutions.pages.dev` (o el hostname real de tu proyecto Pages)
-   - Proxy: activado (nube naranja)
-2. En Cloudflare → Rules → Redirect Rules, crea una regla:
-   - Si el host es `www.ehs-solutions.online` → redirigir 301 a `https://ehs-solutions.online` conservando la ruta.
+### Paso 1.1 — Agregar `www` como dominio personalizado en Pages
 
-Alternativa: agregar el dominio `www` como custom domain del proyecto en Pages y dejar que Pages haga el redirect.
+Esto crea el registro DNS correcto automáticamente.
+
+1. Entra a https://dash.cloudflare.com
+2. Menú izquierdo → **Workers & Pages**
+3. Clic en el proyecto **ehs-solutions**
+4. Pestaña **Custom domains**
+5. Botón **Set up a custom domain**
+6. Escribe: `www.ehs-solutions.online`
+7. Clic en **Continue** → **Activate domain**
+
+Si te advierte que ya existe un registro `www`, elige reemplazarlo.
+
+### Paso 1.2 — Verificar que el CNAME quedó bien
+
+1. En el dashboard, entra a la zona **ehs-solutions.online**
+2. Menú izquierdo → **DNS** → **Records**
+3. Busca la fila `www`. Debe verse así:
+
+| Type | Name | Content | Proxy |
+|---|---|---|---|
+| CNAME | www | ehs-solutions.pages.dev | Proxied (naranja) |
+
+Si en su lugar hay un registro **A** con una IP, bórralo y créalo de nuevo:
+- **Type:** `CNAME`
+- **Name:** `www`
+- **Target:** `ehs-solutions.pages.dev`
+- **Proxy status:** Proxied (nube naranja)
+- **TTL:** Auto
+
+### Paso 1.3 — Redirigir `www` al dominio sin www (301)
+
+1. En la zona **ehs-solutions.online** → menú izquierdo → **Rules** → **Redirect Rules**
+2. Clic en **Create rule**
+3. **Rule name:** `www a apex`
+4. En **When incoming requests match**, elige **Custom filter expression**:
+   - **Field:** `Hostname`
+   - **Operator:** `equals`
+   - **Value:** `www.ehs-solutions.online`
+5. En **Then**:
+   - **Type:** `Static`
+   - **URL:** `https://ehs-solutions.online`
+   - **Status code:** `301`
+   - Marca **Preserve query string**
+6. Clic en **Deploy**
+
+Resultado esperado: `https://www.ehs-solutions.online` debe responder **301** hacia `https://ehs-solutions.online`.
 
 ---
 
 ## Pendiente 2 — Google Search Console
 
-1. Entra a https://search.google.com/search-console
-2. Agrega la propiedad **Dominio**: `ehs-solutions.online`
-   (verificación por DNS con el TXT que te da Google — es la más robusta)
-3. Verifica
-4. En **Sitemaps**, envía: `sitemap.xml`
-5. En **Inspección de URL**, pega `https://ehs-solutions.online/` y pulsa **Solicitar indexación**
+Usa la propiedad de tipo **Dominio**: cubre `www`, sin `www` y todos los subdominios en una sola.
 
-La primera indexación suele tardar entre 3 días y 2 semanas.
+### Paso 2.1 — Crear la propiedad
+
+1. Entra a https://search.google.com/search-console
+2. Arriba a la izquierda, abre el selector de propiedades → **+ Add property**
+3. Elige la tarjeta **Domain** (NO "URL prefix")
+4. Escribe: `ehs-solutions.online`
+5. Clic en **Continue**
+
+Google te mostrará un registro TXT parecido a:
+
+```
+google-site-verification=AbCdEf123456...
+```
+
+Cópialo completo.
+
+### Paso 2.2 — Agregar el TXT en Cloudflare
+
+1. Dashboard de Cloudflare → zona **ehs-solutions.online** → **DNS** → **Records**
+2. Clic en **Add record**
+3. Llena:
+   - **Type:** `TXT`
+   - **Name:** `@`
+   - **Content:** el valor `google-site-verification=...` que te dio Google
+   - **TTL:** Auto
+4. Clic en **Save**
+
+### Paso 2.3 — Verificar
+
+1. Vuelve a la pestaña de Search Console
+2. Clic en **Verify**
+
+Suele verificar en segundos. Si falla, espera 5 minutos y reintenta (propagación DNS).
+
+### Paso 2.4 — Enviar el sitemap
+
+1. En Search Console, menú izquierdo → **Sitemaps**
+2. En "Add a new sitemap", escribe: `sitemap.xml`
+3. Clic en **Submit**
+
+Debe quedar como `https://ehs-solutions.online/sitemap.xml` con estado **Success**.
+
+### Paso 2.5 — Pedir la indexación de la home
+
+1. Arriba, en la barra de búsqueda de Search Console, pega: `https://ehs-solutions.online/`
+2. Espera el análisis
+3. Clic en **Request indexing**
+
+La primera indexación tarda entre 3 días y 2 semanas.
+
+### Notas
+
+- No agregues `ehs-solutions.pages.dev` como propiedad aparte: es un dominio duplicado y diluye la autoridad.
+- Revisa **Pages** en Search Console a los 3 días para confirmar que la home quedó indexada.
 
 ---
 
