@@ -10,6 +10,17 @@ cp index.html dist/
 cp logo.png dist/
 cp logo.svg dist/
 
+echo "== Copiando archivos SEO =="
+cp robots.txt dist/
+cp sitemap.xml dist/
+cp site.webmanifest dist/
+cp og-image.png dist/
+cp seo_icons/favicon-32x32.png dist/
+cp seo_icons/favicon-48x48.png dist/
+cp seo_icons/apple-touch-icon.png dist/
+cp seo_icons/icon-192.png dist/
+cp seo_icons/icon-512.png dist/
+
 echo "== Instalando y compilando LMS =="
 cd frontend/lms
 npm install
@@ -24,6 +35,7 @@ echo "== Copiando 200.html, _routes.json y _redirects =="
 cp dist/app/index.html dist/app/200.html
 cp _routes.json dist/
 cp _redirects dist/
+cp _headers dist/
 
 echo "== Generando functions/app/[[catchall]].js con el HTML actual (evita hashes desincronizados) =="
 mkdir -p functions/app

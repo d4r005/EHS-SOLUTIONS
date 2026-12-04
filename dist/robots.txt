@@ -1,0 +1,15 @@
+# robots.txt — EHS Solutions
+# https://ehs-solutions.online
+
+User-agent: *
+Allow: /
+
+# Aplicación privada (LMS): requiere sesión, no aporta valor en buscadores
+Disallow: /app/
+Disallow: /api/
+
+# Rastreo de imágenes permitido
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://ehs-solutions.online/sitemap.xml
