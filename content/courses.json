@@ -1,0 +1,394 @@
+[
+  {
+    "id": 5,
+    "slug": "seguridad-en-trabajos-en-alturas",
+    "title": "Seguridad en Trabajos en Alturas",
+    "short_description": "Capacitación en NOM-009-STPS-2011 para la prevención de caídas y trabajo seguro en alturas.",
+    "description": "Programa especializado en la identificación de riesgos, uso de arneses y líneas de vida, y protocolos de rescate para trabajos en altura, alineado a la normativa vigente.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "intermediate",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Alturas.jpg",
+    "temario": [
+      {
+        "modulo": "Fundamentos de Seguridad en Alturas",
+        "lecciones": [
+          "Marco normativo y riesgos de caída",
+          "Equipo de protección personal contra caídas"
+        ]
+      },
+      {
+        "modulo": "Procedimientos de Trabajo Seguro",
+        "lecciones": [
+          "Sistemas de anclaje y líneas de vida",
+          "Procedimientos de rescate y emergencia"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "seguridad-en-trabajos-de-soldadura-y-oxicorte",
+    "title": "Seguridad en Trabajos de Soldadura y Oxicorte",
+    "short_description": "Identificación de riesgos y procedimientos seguros para trabajos en caliente, soldadura y oxicorte.",
+    "description": "Capacitación en manejo seguro de equipos de soldadura y oxicorte, control de riesgos de incendio/explosión y uso de equipo de protección personal especializado.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "intermediate",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Soldadura.png",
+    "temario": [
+      {
+        "modulo": "Riesgos en Trabajos en Caliente",
+        "lecciones": [
+          "Identificación de riesgos de soldadura y oxicorte",
+          "Equipo de protección personal especializado"
+        ]
+      },
+      {
+        "modulo": "Procedimientos Seguros de Trabajo",
+        "lecciones": [
+          "Permisos de trabajo en caliente",
+          "Prevención de incendios y explosiones"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "formacion-de-brigadas-de-emergencia",
+    "title": "Formación de Brigadas de Emergencia (Evacuación, Búsqueda y Rescate, Contra Incendios, Primeros Auxilios)",
+    "short_description": "Organización y respuesta operativa de brigadas de emergencia: evacuación, búsqueda y rescate, combate de incendios y primeros auxilios.",
+    "description": "Programa integral para formar brigadas internas de emergencia: combate de incendios, evacuación, primeros auxilios y coordinación en situaciones de crisis.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "intermediate",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Brigadas.png",
+    "temario": [
+      {
+        "modulo": "Organización de Brigadas",
+        "lecciones": [
+          "Roles y funciones del brigadista",
+          "Plan de emergencia y evacuación"
+        ]
+      },
+      {
+        "modulo": "Respuesta Operativa",
+        "lecciones": [
+          "Combate de incendios y uso de extintores",
+          "Primeros auxilios y búsqueda y rescate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "seguridad-en-espacios-confinados",
+    "title": "Seguridad en Espacios Confinados",
+    "short_description": "Identificación y control de riesgos al ingresar y trabajar en espacios confinados.",
+    "description": "Curso sobre permisos de entrada, monitoreo de atmósferas, ventilación y rescate en espacios confinados conforme a la normativa de seguridad.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "advanced",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Confinados.jpg",
+    "temario": [
+      {
+        "modulo": "Identificación de Riesgos",
+        "lecciones": [
+          "Definición y clasificación de espacios confinados",
+          "Atmósferas peligrosas y monitoreo de gases"
+        ]
+      },
+      {
+        "modulo": "Procedimientos de Ingreso Seguro",
+        "lecciones": [
+          "Permiso de entrada y ventilación",
+          "Rescate en espacios confinados"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "aseguramiento-de-energia-loto",
+    "title": "Aseguramiento de Energía (LOTO)",
+    "short_description": "Procedimientos de bloqueo y etiquetado para el control de energías peligrosas.",
+    "description": "Capacitación en procedimientos LOTO (Lockout/Tagout) para el aislamiento seguro de energías eléctrica, mecánica, hidráulica y neumática durante mantenimiento.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "intermediate",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/LOTO.png",
+    "temario": [
+      {
+        "modulo": "Fundamentos de LOTO",
+        "lecciones": [
+          "Tipos de energía peligrosa",
+          "Procedimiento de bloqueo y etiquetado"
+        ]
+      },
+      {
+        "modulo": "Aplicación Práctica de LOTO",
+        "lecciones": [
+          "Verificación de energía cero",
+          "Restauración segura de energía"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "formacion-de-instructores",
+    "title": "Formación de Instructores",
+    "short_description": "Desarrollo de habilidades didácticas para instructores internos de capacitación EHS.",
+    "description": "Programa dirigido a formar instructores internos capaces de diseñar, impartir y evaluar capacitaciones en seguridad, salud y medio ambiente.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "advanced",
+    "category": "General",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Formacion de Instructores.jpg",
+    "temario": [
+      {
+        "modulo": "Fundamentos de la Enseñanza",
+        "lecciones": [
+          "Principios de aprendizaje de adultos",
+          "Diseño de contenido didáctico"
+        ]
+      },
+      {
+        "modulo": "Habilidades del Instructor",
+        "lecciones": [
+          "Técnicas de facilitación y evaluación",
+          "Manejo de grupos y retroalimentación"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "formacion-de-supervisores-de-seguridad-y-salud-ocupacional",
+    "title": "Formación de Supervisores de Seguridad y Salud Ocupacional",
+    "short_description": "Preparación de supervisores para la gestión de seguridad y salud en el trabajo.",
+    "description": "Curso enfocado en preparar a supervisores para la identificación de riesgos, liderazgo en seguridad, cumplimiento normativo e investigación de incidentes.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "advanced",
+    "category": "Salud Ocupacional",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Supervisores.png",
+    "temario": [
+      {
+        "modulo": "Gestión de Seguridad y Salud Ocupacional",
+        "lecciones": [
+          "Liderazgo en seguridad y salud ocupacional",
+          "Identificación y evaluación de riesgos"
+        ]
+      },
+      {
+        "modulo": "Cumplimiento Normativo",
+        "lecciones": [
+          "Normativa STPS aplicable",
+          "Investigación de incidentes y acciones correctivas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "manejo-seguro-de-montacargas",
+    "title": "Manejo Seguro de Montacargas",
+    "short_description": "Operación segura de montacargas: inspección, capacidad de carga, maniobras y prevención de accidentes.",
+    "description": "Curso teórico-práctico para operadores de montacargas: inspección pre-operacional del equipo, capacidad de carga y estabilidad, maniobras seguras, señalización en áreas de trabajo y prevención de accidentes en almacén y piso de producción.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "intermediate",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Montacargas.jpg",
+    "temario": [
+      {
+        "modulo": "Fundamentos y Marco Legal",
+        "lecciones": [
+          "Marco normativo y responsabilidades del operador",
+          "Tipos de montacargas, componentes y revisión preoperacional"
+        ]
+      },
+      {
+        "modulo": "Operación Segura y Prevención",
+        "lecciones": [
+          "Estabilidad, centro de carga y capacidad nominal",
+          "Maniobras críticas, peatones y prevención de accidentes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "comision-de-seguridad-e-higiene",
+    "title": "Formación para Integrantes de la Comisión de Seguridad e Higiene (NOM-019-STPS-2011)",
+    "short_description": "Integración, funciones y operación de la Comisión de Seguridad e Higiene conforme a la NOM-019-STPS-2011.",
+    "description": "Formación de los integrantes de la Comisión de Seguridad e Higiene conforme a la NOM-019-STPS-2011: integración y funcionamiento de la comisión, funciones y obligaciones de sus miembros, recorridos de verificación, investigación de accidentes y elaboración de actas y programas de seguridad.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "beginner",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/NOM-019.jpg",
+    "temario": [
+      {
+        "modulo": "Marco Normativo y Constitución",
+        "lecciones": [
+          "Marco normativo y obligaciones del patrón",
+          "Constitución, integración y funciones de la comisión"
+        ]
+      },
+      {
+        "modulo": "Operación y Funcionamiento",
+        "lecciones": [
+          "Recorridos de verificación de condiciones de seguridad",
+          "Reuniones, actas y seguimiento"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "sustancias-quimicas-peligrosas",
+    "title": "Manejo Seguro de Sustancias Químicas Peligrosas (NOM-018-STPS-2015)",
+    "short_description": "Identificación de peligros, hojas de datos de seguridad (SDS), SGA y manejo seguro de sustancias químicas según la NOM-018-STPS-2015.",
+    "description": "Identificación de peligros de sustancias químicas, lectura e interpretación de hojas de datos de seguridad (SDS), Sistema Globalmente Armonizado (SGA), almacenamiento compatible, control de derrames y derrames y selección de equipo de protección personal conforme a la NOM-018-STPS-2015.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "advanced",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/NOM-018.jpg",
+    "temario": [
+      {
+        "modulo": "Marco Normativo y Comunicación de Peligros",
+        "lecciones": [
+          "Marco normativo y comunicación de peligros",
+          "Sistema armonizado: pictogramas, palabras de advertencia y etiquetas"
+        ]
+      },
+      {
+        "modulo": "Identificación, Almacenamiento y Respuesta",
+        "lecciones": [
+          "Hojas de datos de seguridad (SDS) y su uso real",
+          "Almacenamiento seguro, compatibilidad y respuesta a derrames"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "seguridad-en-instalaciones-electricas",
+    "title": "Seguridad en Trabajos de Operación y Mantenimiento de Instalaciones Eléctricas (NOM-029-STPS-2011)",
+    "short_description": "Operación y mantenimiento seguro de instalaciones eléctricas: distancias, bloqueo y trabajos con y sin tensión según la NOM-029-STPS-2011.",
+    "description": "Requisitos de seguridad para la operación y mantenimiento de instalaciones eléctricas conforme a la NOM-029-STPS-2011: distancias de seguridad, bloqueo y etiquetado, trabajos con y sin tensión, equipo de protección dieléctrico y autorizaciones de trabajo.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "advanced",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/NOM-029.jpg",
+    "temario": [
+      {
+        "modulo": "Riesgos Eléctricos y Marco Normativo",
+        "lecciones": [
+          "Efectos de la corriente eléctrica y marco normativo",
+          "Clasificación de trabajos eléctricos y distancias de seguridad"
+        ]
+      },
+      {
+        "modulo": "Trabajo Seguro: Desenergizado y Energizado",
+        "lecciones": [
+          "Trabajo desenergizado: las cinco reglas de oro",
+          "Trabajo energizado, arco eléctrico y equipo de protección"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "ergonomia-y-manejo-manual-de-cargas",
+    "title": "Ergonomía y Manejo Manual de Cargas (NOM-036-1-STPS-2018)",
+    "short_description": "Prevención de lesiones musculoesqueléticas y técnicas seguras de manejo manual de cargas (NOM-036-1-STPS-2018).",
+    "description": "Prevención de trastornos musculoesqueléticos: identificación de factores de riesgo ergonómico, evaluación de puestos de trabajo, técnicas correctas de levantamiento, transporte y descarga manual de cargas conforme a la NOM-036-1-STPS-2018.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "beginner",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/NOM-036.jpg",
+    "temario": [
+      {
+        "modulo": "Marco Normativo y Factores de Riesgo",
+        "lecciones": [
+          "Marco normativo y obligaciones en manejo manual de cargas",
+          "Factores de riesgo ergonómico y anatomía de la lesión"
+        ]
+      },
+      {
+        "modulo": "Evaluación, Técnica y Control",
+        "lecciones": [
+          "Evaluación ergonómica del puesto de trabajo",
+          "Técnica de levantamiento y programa de prevención"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "seguridad-en-cadena-de-suministro-ctpat",
+    "title": "Seguridad en la Cadena de Suministro y Concientización CTPAT",
+    "short_description": "Criterios de seguridad y concientización del personal bajo el programa CTPAT.",
+    "description": "Concientización en seguridad de la cadena de suministro bajo el programa CTPAT: criterios mínimos de seguridad, control de accesos, verificación de personal y proveedores, prevención de contaminación de la carga y reporte de incidentes.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "intermediate",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/CTPAT.jpg",
+    "temario": [
+      {
+        "modulo": "Fundamentos del Programa CTPAT",
+        "lecciones": [
+          "Origen, alcance y beneficios del programa CTPAT",
+          "Criterios mínimos de seguridad del programa"
+        ]
+      },
+      {
+        "modulo": "Implementación y Cultura de Seguridad",
+        "lecciones": [
+          "Análisis de riesgos y plan de seguridad",
+          "Concientización del personal y reporte de incidentes"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "tecnicos-en-urgencias-medicas",
+    "title": "Técnicos en Urgencias Médicas Nivel 1 (Básico)",
+    "short_description": "Atención básica de urgencias médicas: RCP, uso de DEA, control de hemorragias e inmovilización.",
+    "description": "Formación de primer respondiente en urgencias médicas: evaluación de la escena y del paciente, toma de signos vitales, RCP y uso de DEA, control de hemorragias, inmovilización y traslado seguro del paciente.",
+    "price": 350.0,
+    "duration_hours": 8,
+    "difficulty_level": "beginner",
+    "category": "Seguridad Industrial",
+    "thumbnail_url": "https://tsqlpjliqslgzookdqvg.supabase.co/storage/v1/object/public/thumbnails/Urgencias.jpg",
+    "temario": [
+      {
+        "modulo": "Fundamentos de la Atención Prehospitalaria",
+        "lecciones": [
+          "Rol del TUM, marco legal y bioseguridad",
+          "Evaluación inicial del paciente: método ABCDE"
+        ]
+      },
+      {
+        "modulo": "Atención de Emergencias y Traslado",
+        "lecciones": [
+          "Manejo inicial del trauma y soporte vital básico",
+          "Búsqueda, rescate y traslado seguro del paciente"
+        ]
+      }
+    ]
+  }
+]

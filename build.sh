@@ -12,7 +12,6 @@ cp logo.svg dist/
 
 echo "== Copiando archivos SEO =="
 cp robots.txt dist/
-cp sitemap.xml dist/
 cp site.webmanifest dist/
 cp og-image.png dist/
 cp seo_icons/favicon-32x32.png dist/
@@ -56,5 +55,8 @@ export async function onRequest() {
   });
 }
 FUNCEOF
+
+echo "== Copiando páginas SEO de curso y blog =="
+cp -r seo-pages/* dist/
 
 echo "== Build combinado listo en /dist =="
