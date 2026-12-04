@@ -30,7 +30,13 @@ Dominio canónico: **https://ehs-solutions.online**
 
 ---
 
-## Pendiente 1 — Arreglar `www.ehs-solutions.online`
+## ✅ Completado — Arreglar `www.ehs-solutions.online`
+
+> **Estado: RESUELTO el 2026-12-04.** `www` quedó como dominio personalizado Active con SSL,
+> el CNAME apunta a `ehs-solutions.pages.dev` y la Redirect Rule `www a apex` devuelve 301
+> conservando rutas y query string. Verificado en vivo.
+
+### Detalle histórico del problema
 
 **Datos confirmados del proyecto:**
 
